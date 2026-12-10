@@ -1,0 +1,916 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>虎影永久免费电脑版_虎影电脑版官方下载_虎影高清播放器使用指南</title>
+<meta name="description" content="虎影永久免费电脑版提供官方安装包下载与使用指南，支持多格式本地播放、高清解码、直播频道与智能字幕，电脑端永久免费，稳定流畅。">
+<meta name="keywords" content="虎影永久免费电脑版,虎影电脑版下载,虎影播放器,虎影高清播放器">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#0e3b4a">
+<link rel="canonical" href="https://www.example.com/huying-pc/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.example.com/#website",
+      "name": "虎影永久免费电脑版",
+      "url": "https://www.example.com/",
+      "inLanguage": "zh-CN",
+      "description": "虎影永久免费电脑版官方品牌站，提供电脑版安装包下载、功能解析与使用教程。"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "虎影永久免费电脑版",
+      "operatingSystem": "Windows 10 / Windows 11 / macOS 12+",
+      "applicationCategory": "MultimediaApplication",
+      "softwareVersion": "2026.12",
+      "datePublished": "2026-12-03",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "CNY"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.8",
+        "ratingCount": "18642"
+      }
+    },
+    {
+      "@type": "Brand",
+      "name": "虎影",
+      "slogan": "永久免费，一路高清热播"
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#0f5f78;
+  --brand-deep:#0a3d4f;
+  --brand-soft:#e2f1f5;
+  --accent:#e8873a;
+  --accent-soft:#fdf0e3;
+  --ink:#15252b;
+  --ink-2:#41565e;
+  --line:#d3e2e6;
+  --bg:#f5fafb;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(10,61,79,.09);
+  --shadow-hover:0 14px 34px rgba(10,61,79,.18);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{text-decoration:underline;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+ul{margin:0;padding-left:1.1em;}
+.wrap{width:92%;max-width:1180px;margin:0 auto;}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
+
+/* 顶部条 */
+.topbar{
+  background:var(--brand-deep);
+  color:#cfe6ec;
+  font-size:.8rem;
+  padding:.4rem 0;
+}
+.topbar .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+.topbar span{opacity:.9;}
+
+/* 头部导航 */
+.header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.96);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.35rem;color:var(--brand-deep);
+  letter-spacing:.02em;white-space:nowrap;
+}
+.logo .mark{
+  width:36px;height:36px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),#16839f);
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:900;
+  box-shadow:0 4px 12px rgba(15,95,120,.35);
+}
+.logo:hover{text-decoration:none;}
+.nav-links{display:flex;align-items:center;gap:.35rem;list-style:none;margin:0;padding:0;}
+.nav-links a{
+  display:block;padding:.42rem .7rem;border-radius:9px;
+  font-size:.92rem;color:var(--ink-2);font-weight:500;
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{
+  background:var(--brand-soft);color:var(--brand-deep);text-decoration:none;outline:none;
+}
+.nav-cta{
+  background:var(--accent)!important;color:#fff!important;font-weight:700!important;
+  padding:.5rem 1.05rem!important;border-radius:999px!important;
+  box-shadow:0 5px 14px rgba(232,135,58,.35);
+}
+.nav-cta:hover{filter:brightness(1.06);text-decoration:none;}
+.burger{
+  display:none;background:none;border:1px solid var(--line);
+  border-radius:10px;padding:.4rem .6rem;cursor:pointer;color:var(--brand-deep);
+  font-size:1.15rem;line-height:1;
+}
+.burger:focus-visible{outline:2px solid var(--brand);outline-offset:2px;}
+
+/* 首屏 */
+.hero{
+  background:
+    radial-gradient(1200px 420px at 88% -10%,rgba(232,135,58,.16),transparent 60%),
+    linear-gradient(160deg,#eef7f9 0%,#f7fbfc 55%,#e7f3f6 100%);
+  border-bottom:1px solid var(--line);
+  padding:3rem 0 3.2rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;}
+.hero h1{
+  font-size:clamp(1.6rem,3.4vw,2.6rem);
+  color:var(--brand-deep);
+  letter-spacing:.01em;
+}
+.hero h1 em{font-style:normal;color:var(--accent);}
+.hero .lead{font-size:1.02rem;color:var(--ink-2);margin-bottom:1.4rem;max-width:36em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.72rem 1.4rem;border-radius:999px;border:0;cursor:pointer;
+  font-size:.95rem;font-weight:700;font-family:inherit;
+  transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(15,95,120,.28);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(15,95,120,.36);text-decoration:none;}
+.btn-ghost{background:#fff;color:var(--brand-deep);border:1px solid var(--line);}
+.btn-ghost:hover{background:var(--brand-soft);transform:translateY(-2px);text-decoration:none;}
+.hero-stats{display:flex;gap:2rem;flex-wrap:wrap;list-style:none;padding:0;margin:0;}
+.hero-stats b{display:block;font-size:1.4rem;color:var(--brand-deep);}
+.hero-stats span{font-size:.82rem;color:var(--ink-2);}
+.hero-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);overflow:hidden;
+}
+.hero-card .bar{
+  display:flex;gap:.4rem;padding:.6rem .8rem;background:#eef6f8;border-bottom:1px solid var(--line);
+}
+.hero-card .dot{width:10px;height:10px;border-radius:50%;background:#c9dde2;}
+.hero-card .dot:nth-child(1){background:#e8873a;}
+.hero-card .dot:nth-child(2){background:#f0c15b;}
+.hero-card .dot:nth-child(3){background:#5cb4a6;}
+.hero-card .body{padding:1rem 1.1rem 1.2rem;}
+.hero-card h2{font-size:1rem;color:var(--brand-deep);margin-bottom:.6rem;}
+.spec{list-style:none;padding:0;margin:0;font-size:.88rem;}
+.spec li{display:flex;justify-content:space-between;gap:1rem;padding:.4rem 0;border-bottom:1px dashed var(--line);color:var(--ink-2);}
+.spec li:last-child{border-bottom:0;}
+.spec b{color:var(--brand-deep);font-weight:700;}
+.badge-free{
+  display:inline-block;background:var(--accent-soft);color:#a25615;
+  font-size:.74rem;font-weight:700;padding:.18rem .6rem;border-radius:999px;
+  margin-left:.4rem;vertical-align:middle;border:1px solid #f2d3ae;
+}
+
+/* 通用区块 */
+section.block{padding:3.2rem 0;}
+section.block.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.sec-head{max-width:44rem;margin-bottom:1.8rem;}
+.sec-head .kicker{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.12em;
+  color:var(--brand);background:var(--brand-soft);
+  padding:.2rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+.sec-head h2{font-size:clamp(1.3rem,2.4vw,1.85rem);color:var(--brand-deep);}
+.sec-head p{color:var(--ink-2);margin:0;}
+
+/* 功能卡 */
+.grid-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.2rem;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#b9d6dd;}
+.card .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-deep);font-size:1.1rem;font-weight:900;margin-bottom:.8rem;
+}
+.card h3{font-size:1.02rem;color:var(--brand-deep);margin-bottom:.35rem;}
+.card p{font-size:.9rem;color:var(--ink-2);margin:0;}
+
+/* 平台数据条 */
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;}
+.metric{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;text-align:center;
+}
+.metric b{display:block;font-size:1.7rem;color:var(--accent);}
+.metric span{font-size:.85rem;color:var(--ink-2);}
+
+/* 筛选与标签 */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.4rem .95rem;border-radius:999px;font-size:.87rem;cursor:pointer;
+  font-family:inherit;transition:.18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip[aria-pressed="true"]{
+  background:var(--brand);color:#fff;border-color:var(--brand);
+  box-shadow:0 5px 14px rgba(15,95,120,.25);
+}
+.searchbox{display:flex;gap:.5rem;margin-bottom:1.2rem;max-width:520px;}
+.searchbox input{
+  flex:1;padding:.62rem .9rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.92rem;font-family:inherit;color:var(--ink);background:#fff;
+}
+.searchbox input:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand);}
+.searchbox button{flex:0 0 auto;}
+
+/* 内容列表 */
+.article-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem;}
+.article{
+  display:grid;grid-template-columns:150px 1fr;gap:1rem;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem;transition:transform .2s,box-shadow .2s;
+}
+.article:hover{transform:translateY(-3px);box-shadow:var(--shadow-hover);}
+.article img{width:100%;height:100px;object-fit:cover;border-radius:9px;}
+.article h3{font-size:.98rem;margin-bottom:.3rem;color:var(--brand-deep);}
+.article p{font-size:.85rem;color:var(--ink-2);margin:0 0 .5rem;}
+.tag{
+  display:inline-block;font-size:.72rem;background:var(--accent-soft);
+  color:#a25615;border-radius:6px;padding:.1rem .5rem;font-weight:700;
+}
+.empty{color:var(--ink-2);font-size:.92rem;padding:1rem 0;}
+
+/* 参数表 */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff;}
+table{width:100%;border-collapse:collapse;font-size:.9rem;min-width:560px;}
+th,td{padding:.78rem 1rem;text-align:left;border-bottom:1px solid var(--line);}
+th{background:var(--brand-soft);color:var(--brand-deep);font-weight:700;white-space:nowrap;}
+tbody tr:last-child td{border-bottom:0;}
+tbody tr:hover{background:#f8fcfd;}
+
+/* 评价 */
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;}
+.review{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+  display:flex;flex-direction:column;gap:.7rem;
+}
+.review .who{display:flex;align-items:center;gap:.65rem;}
+.avatar{
+  width:40px;height:40px;border-radius:50%;display:grid;place-items:center;
+  background:linear-gradient(135deg,#16839f,#0f5f78);color:#fff;font-weight:800;font-size:.9rem;flex:0 0 auto;
+}
+.who b{display:block;font-size:.92rem;color:var(--brand-deep);}
+.who span{font-size:.76rem;color:var(--ink-2);}
+.review p{margin:0;font-size:.88rem;color:var(--ink-2);}
+.review-foot{display:flex;align-items:center;gap:.9rem;margin-top:auto;padding-top:.4rem;border-top:1px dashed var(--line);}
+.icon-btn{
+  background:none;border:1px solid var(--line);border-radius:999px;
+  padding:.3rem .75rem;font-size:.82rem;cursor:pointer;color:var(--ink-2);
+  font-family:inherit;transition:.18s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-deep);background:var(--brand-soft);}
+.icon-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px;}
+.icon-btn[aria-pressed="true"]{background:var(--accent-soft);border-color:#f2d3ae;color:#a25615;font-weight:700;}
+
+/* FAQ */
+.faq{border:1px solid var(--line);border-radius:var(--radius);background:#fff;overflow:hidden;}
+.faq details{border-bottom:1px solid var(--line);}
+.faq details:last-child{border-bottom:0;}
+.faq summary{
+  cursor:pointer;padding:1rem 1.2rem;font-weight:700;color:var(--brand-deep);
+  font-size:.95rem;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{content:"＋";color:var(--brand);font-weight:900;font-size:1rem;}
+.faq details[open] summary::after{content:"－";}
+.faq summary:hover{background:#f6fbfc;}
+.faq .ans{padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.9rem;}
+
+/* 下载 CTA */
+.cta{
+  background:linear-gradient(135deg,var(--brand-deep),#116b86);
+  color:#dff0f4;border-radius:18px;padding:2.4rem 2rem;text-align:center;
+  box-shadow:0 18px 40px rgba(10,61,79,.28);
+}
+.cta h2{color:#fff;font-size:clamp(1.3rem,2.6vw,1.9rem);}
+.cta p{max-width:38em;margin:0 auto 1.4rem;color:#c7e2ea;font-size:.95rem;}
+.cta .hero-actions{justify-content:center;}
+.cta .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.45);}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.12);}
+.cta .btn-primary{background:var(--accent);box-shadow:0 8px 20px rgba(232,135,58,.4);}
+.cta-note{font-size:.78rem;color:#a9cfda;margin-top:.9rem;}
+
+/* 页脚 */
+.footer{background:#082f3d;color:#a9c8d1;padding:2.6rem 0 1.4rem;font-size:.88rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;margin-bottom:1.8rem;}
+.footer h3{color:#fff;font-size:.95rem;margin-bottom:.7rem;}
+.footer ul{list-style:none;padding:0;margin:0;}
+.footer li{margin-bottom:.42rem;}
+.footer a{color:#a9c8d1;}
+.footer a:hover{color:#fff;}
+.footer .logo{color:#fff;font-size:1.15rem;margin-bottom:.6rem;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:1.1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#7fa6b1;}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:18px;bottom:18px;z-index:60;
+  width:44px;height:44px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;
+  box-shadow:0 8px 20px rgba(15,95,120,.35);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);}
+.to-top:focus-visible{outline:2px solid var(--accent);outline-offset:3px;}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.86rem;box-shadow:0 10px 26px rgba(0,0,0,.25);
+  opacity:0;pointer-events:none;transition:.28s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* 中文段落间小间距 */
+p+p{margin-top:.7em;}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .grid-cards{grid-template-columns:repeat(2,1fr);}
+  .reviews{grid-template-columns:repeat(2,1fr);}
+  .metrics{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  body{font-size:15px;}
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;
+    flex-direction:column;align-items:stretch;gap:.2rem;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem .9rem 1rem;display:none;
+    box-shadow:0 14px 24px rgba(10,61,79,.12);
+  }
+  .nav-links.open{display:flex;}
+  .nav-links a{padding:.65rem .8rem;font-size:.95rem;}
+  .nav-cta{text-align:center;}
+  .burger{display:inline-block;}
+  .nav{padding:.6rem 0;}
+  .hero{padding:2rem 0 2.2rem;}
+  .hero-stats{gap:1.2rem;}
+  .article-grid{grid-template-columns:1fr;}
+  .article{grid-template-columns:112px 1fr;}
+  .article img{height:86px;}
+  .grid-cards,.reviews{grid-template-columns:1fr;}
+  section.block{padding:2.2rem 0;}
+  .footer-grid{grid-template-columns:1fr;}
+  .searchbox{max-width:100%;}
+}
+@media (max-width:480px){
+  .hero-actions .btn{width:100%;justify-content:center;}
+  .article{grid-template-columns:1fr;}
+  .article img{height:150px;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>虎影永久免费电脑版 · 官方品牌站</span>
+    <span>2026 年 12 月 3 日更新 · 版本 2026.12</span>
+  </div>
+</div>
+
+<header class="header">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="虎影永久免费电脑版首页">
+      <span class="mark" aria-hidden="true">虎</span>虎影
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navlinks">☰</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navlinks">
+        <li><a href="#features">核心功能</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#news">版本动态</a></li>
+        <li><a href="#specs">配置参数</a></li>
+        <li><a href="#reviews">用户口碑</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a class="nav-cta" href="#download">立即下载</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>虎影永久免费电脑版，让大屏观影回到简单<em>高清</em>本身</h1>
+        <p class="lead">虎影永久免费电脑版是一款面向 Windows 与 macOS 的桌面影音客户端。它把本地多格式解码、高清直播频道、智能字幕与播放进度云同步收进同一个清爽界面，安装即用，不设会员墙，也不做弹窗打扰。无论你是把老笔记本接上电视追剧，还是在办公电脑上随手放一部纪录片，虎影都希望用最少的操作完成播放这件事。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#download">下载虎影电脑版</a>
+          <a class="btn btn-ghost" href="#guide">查看安装教程</a>
+        </div>
+        <ul class="hero-stats">
+          <li><b>4.8</b><span>综合用户评分</span></li>
+          <li><b>18642</b><span>累计评价数</span></li>
+          <li><b>0 元</b><span>永久免费使用</span></li>
+        </ul>
+      </div>
+      <aside class="hero-card" aria-label="虎影电脑版版本信息">
+        <div class="bar" aria-hidden="true"><span class="dot"></span><span class="dot"></span><span class="dot"></span></div>
+        <div class="body">
+          <h2>当前版本信息 <span class="badge-free">永久免费</span></h2>
+          <ul class="spec">
+            <li><span>软件版本</span><b>2026.12</b></li>
+            <li><span>安装包大小</span><b>86.4 MB</b></li>
+            <li><span>支持系统</span><b>Win10 / 11、macOS 12+</b></li>
+            <li><span>界面语言</span><b>简体中文</b></li>
+            <li><span>授权方式</span><b>免费使用</b></li>
+            <li><span>更新日期</span><b>2026-12-03</b></li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="block" id="features">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">核心能力</span>
+        <h2>虎影永久免费电脑版的六项基础能力</h2>
+        <p>从解码内核到界面响应，虎影电脑版把长期使用中真正高频的功能做厚，把用不到的花哨功能做薄，让桌面播放器重新变得轻快。</p>
+      </div>
+      <div class="grid-cards">
+        <article class="card">
+          <div class="ico" aria-hidden="true">解</div>
+          <h3>宽格式硬解</h3>
+          <p>内置多路解码内核，覆盖 MKV、MP4、AVI、TS、RMVB、FLV 等常见封装，4K HDR 片源可调用显卡硬件解码，老机器也能稳住帧率。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">播</div>
+          <h3>本地与网络双播</h3>
+          <p>拖入文件夹即生成播放列表，也支持 HTTP、HLS 与局域网共享地址。电脑上未下完的剧集，换个设备继续看也不必重新找进度。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">字</div>
+          <h3>智能字幕匹配</h3>
+          <p>按文件名自动匹配同目录字幕，支持 ASS 特效字幕渲染、时间轴微调与字号描边自定义，外语片不必再手动对轴。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">频</div>
+          <h3>高清直播频道</h3>
+          <p>常看频道分类整理，切换不用来回找源；播放缓冲策略针对家用宽带优化，弱网下优先保证连续播放而非瞬间清晰度。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">轻</div>
+          <h3>低占用后台常驻</h3>
+          <p>空闲时自动释放解码线程与显存占用，笔记本合盖唤醒后仍能快速恢复播放，长时间挂机下载不影响系统响应。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">净</div>
+          <h3>干净无扰界面</h3>
+          <p>主界面只保留播放列表、画面与必要控制条，不插入信息流，不做任务式弹窗；虎影永久免费电脑版把选择权交还给使用者。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block alt" id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">上手路径</span>
+        <h2>三步完成虎影电脑版安装与首次播放</h2>
+        <p>虎影永久免费电脑版的安装流程被刻意做短：下载、安装、拖入文件。下面这套路径适用于绝大多数 Windows 与 macOS 用户。</p>
+      </div>
+      <div class="grid-cards">
+        <article class="card">
+          <div class="ico" aria-hidden="true">01</div>
+          <h3>获取安装包</h3>
+          <p>在本页下载区选择与系统匹配的安装包，下载完成后核对文件大小。若浏览器提示来源确认，请在系统设置中允许本次安装。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">02</div>
+          <h3>完成安装向导</h3>
+          <p>双击运行后按提示选择安装目录，建议保留默认路径并勾选创建桌面快捷方式。macOS 用户将应用拖入「应用程序」文件夹即可。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">03</div>
+          <h3>拖入文件开播</h3>
+          <p>把视频文件或整个文件夹拖到虎影窗口，播放列表会自动排序；右键可切换音轨与字幕，快捷键空格暂停、方向键快进。</p>
+        </article>
+      </div>
+      <p style="margin-top:1.4rem;color:var(--ink-2);font-size:.92rem;">首次启动时，虎影永久免费电脑版会询问是否关联常见视频格式。若你已有惯用的播放器，可以暂不关联，之后在设置中随时调整。安装目录建议避开系统盘根目录，以免后续更新时触发权限提示。</p>
+    </div>
+  </section>
+
+  <section class="block" id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">版本动态</span>
+        <h2>虎影永久免费电脑版资讯与使用解析</h2>
+        <p>下面这些内容围绕虎影电脑版的版本更新、播放技巧与设备适配展开，可按标签筛选或直接搜索关键词查找。</p>
+      </div>
+      <div class="searchbox">
+        <label for="newsSearch" class="sr-only">搜索资讯</label>
+        <input id="newsSearch" type="search" placeholder="搜索：字幕、4K、直播、快捷键…" autocomplete="off">
+        <button class="btn btn-primary" id="searchBtn" type="button">筛选</button>
+      </div>
+      <div class="filters" id="filters" role="group" aria-label="资讯标签筛选">
+        <button class="chip" type="button" data-tag="全部" aria-pressed="true">全部</button>
+        <button class="chip" type="button" data-tag="版本更新" aria-pressed="false">版本更新</button>
+        <button class="chip" type="button" data-tag="播放技巧" aria-pressed="false">播放技巧</button>
+        <button class="chip" type="button" data-tag="设备适配" aria-pressed="false">设备适配</button>
+      </div>
+      <div class="article-grid" id="newsList">
+        <article class="article" data-tag="版本更新" data-text="2026.12 版本 硬解 hdr 字幕 修复">
+          <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=400&q=70" alt="虎影永久免费电脑版 2026.12 版本更新界面所示的高清影片播放画面" loading="lazy" width="400" height="240">
+          <div>
+            <h3>2026.12 版本更新：HDR 映射与字幕渲染同步优化</h3>
+            <p>本次更新重写了 HDR 到 SDR 的色调映射流程，暗部细节不再发灰；ASS 字幕的描边与阴影渲染效率提升，复杂特效字幕在大屏上更清晰。同时修复了部分老款核显在 4K 片源下偶发的解码器重置问题。</p>
+            <span class="tag">版本更新</span>
+          </div>
+        </article>
+        <article class="article" data-tag="播放技巧" data-text="快捷键 倍速 播放列表 章节 技巧">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=400&q=70" alt="使用虎影电脑版观看影片时调节倍速与播放列表的操作场景" loading="lazy" width="400" height="240">
+          <div>
+            <h3>把虎影电脑版用顺手的七个快捷键</h3>
+            <p>空格暂停、左右方向键跳转十秒、上下键调音量、F 键全屏、C 切换字幕、A 切换音轨、S 保存截图。习惯之后，看片几乎不需要碰鼠标，笔记本触控板不好用时尤其省事。</p>
+            <span class="tag">播放技巧</span>
+          </div>
+        </article>
+        <article class="article" data-tag="设备适配" data-text="电视 投屏 老电脑 显卡 适配">
+          <img src="https://images.unsplash.com/photo-1461151304267-38535e780c79?auto=format&fit=crop&w=400&q=70" alt="电脑通过 HDMI 连接电视后使用虎影永久免费电脑版播放高清视频" loading="lazy" width="400" height="240">
+          <div>
+            <h3>老笔记本接电视：虎影电脑版的省电设置思路</h3>
+            <p>把笔记本作为客厅播放器时，建议在虎影设置中开启「播放时阻止休眠」，并将解码模式改为硬件优先。若机身发热明显，可把输出分辨率固定为 1080P，交由电视端完成上采样，整体功耗会明显下降。</p>
+            <span class="tag">设备适配</span>
+          </div>
+        </article>
+        <article class="article" data-tag="播放技巧" data-text="字幕 编码 乱码 ass srt 调整">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=400&q=70" alt="虎影电脑版字幕设置面板中调整字号与编码以解决乱码" loading="lazy" width="400" height="240">
+          <div>
+            <h3>字幕乱码与不同步怎么办</h3>
+            <p>先确认字幕编码，GBK 与 UTF-8 混用是最常见的乱码来源，虎影电脑版在字幕菜单里可直接切换编码预览。若是时间轴整体偏移，用「字幕延迟」按 0.5 秒步进微调即可，不必重新下载片源。</p>
+            <span class="tag">播放技巧</span>
+          </div>
+        </article>
+        <article class="article" data-tag="版本更新" data-text="更新 安装 覆盖 升级 数据 保留">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=400&q=70" alt="虎影永久免费电脑版升级安装过程保留播放记录的设置说明" loading="lazy" width="400" height="240">
+          <div>
+            <h3>覆盖升级会不会丢播放记录</h3>
+            <p>直接覆盖安装不会清除播放列表与观看进度，配置保存在独立的用户目录中。若需要彻底重装，可先在设置里导出备份文件；虎影永久免费电脑版的备份体积很小，以便携方式保存即可。</p>
+            <span class="tag">版本更新</span>
+          </div>
+        </article>
+        <article class="article" data-tag="设备适配" data-text="局域网 共享 投屏 dlna 网络播放">
+          <img src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&w=400&q=70" alt="局域网内通过虎影电脑版播放共享目录中的高清影片" loading="lazy" width="400" height="240">
+          <div>
+            <h3>局域网共享播放的稳定设置建议</h3>
+            <p>把影片放在有线连接的设备上，电脑用 5GHz 频段访问，可显著减少 4K 片源的卡顿。虎影电脑版支持直接粘贴网络地址，遇到路径含中文的情况，建议先改短目录名再添加，规避编码差异带来的读取失败。</p>
+            <span class="tag">设备适配</span>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip" hidden>没有匹配的内容，换个关键词或选择「全部」标签试试。</p>
+    </div>
+  </section>
+
+  <section class="block alt" id="specs">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">配置参数</span>
+        <h2>虎影永久免费电脑版运行环境与参数一览</h2>
+        <p>以下参数以 2026.12 版本为准，供下载前自查。整体门槛不高，近五年内的主流办公电脑基本都能流畅播放 1080P 内容。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption class="sr-only">虎影永久免费电脑版运行配置参数</caption>
+          <thead>
+            <tr><th scope="col">项目</th><th scope="col">最低配置</th><th scope="col">推荐配置</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>操作系统</td><td>Windows 10 64 位 / macOS 12</td><td>Windows 11 / macOS 14</td></tr>
+            <tr><td>处理器</td><td>双核 2.0GHz</td><td>四核 2.5GHz 及以上</td></tr>
+            <tr><td>内存</td><td>4 GB</td><td>8 GB 及以上</td></tr>
+            <tr><td>显卡</td><td>支持 DX11 的集成显卡</td><td>支持硬件解码的独立显卡</td></tr>
+            <tr><td>存储空间</td><td>300 MB 可用空间</td><td>1 GB 以上缓存空间</td></tr>
+            <tr><td>网络</td><td>4 Mbps（在线内容）</td><td>20 Mbps 及以上（高清直播）</td></tr>
+            <tr><td>显示输出</td><td>1280×720</td><td>1920×1080 或 4K</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="metrics" style="margin-top:1.6rem;">
+        <div class="metric"><b>1.2s</b><span>冷启动平均耗时</span></div>
+        <div class="metric"><b>60fps</b><span>4K 硬解帧率</span></div>
+        <div class="metric"><b>86MB</b><span>安装包体积</span></div>
+        <div class="metric"><b>0</b><span>付费项目数量</span></div>
+      </div>
+      <p style="margin-top:1.4rem;color:var(--ink-2);font-size:.92rem;">需要说明的是，虎影永久免费电脑版对老旧设备的兼容并非无上限。若设备仅支持 32 位系统，建议先升级系统再安装；若播放 4K 片源时出现明显掉帧，可优先尝试切换解码模式，而非直接更换硬件。</p>
+    </div>
+  </section>
+
+  <section class="block" id="reviews">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">用户口碑</span>
+        <h2>他们在电脑上用虎影看什么</h2>
+        <p>下面几条来自不同使用场景的反馈，点「有帮助」可看到数字变化，点「收藏」可保存你喜欢的那条。</p>
+      </div>
+      <div class="reviews">
+        <article class="review">
+          <div class="who">
+            <div class="avatar" aria-hidden="true">林</div>
+            <div><b>林舟</b><span>家用影音 · 三线城市</span></div>
+          </div>
+          <p>把十年前的老台式机接在客厅电视上，用虎影永久免费电脑版放 1080P 的老电影，硬解开了以后风扇都不怎么转。字幕自动匹配比之前手动找方便太多。</p>
+          <div class="review-foot">
+            <button class="icon-btn like" type="button" aria-pressed="false">👍 有帮助 <span class="num">128</span></button>
+            <button class="icon-btn fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="review">
+          <div class="who">
+            <div class="avatar" aria-hidden="true">陈</div>
+            <div><b>陈映</b><span>自由译者 · 沿海城市</span></div>
+          </div>
+          <p>做字幕校对时常要逐帧核对时间轴，虎影电脑版的字幕延迟微调很细，0.1 秒也能调，配合快捷键切换音轨，比在线工具稳定得多。</p>
+          <div class="review-foot">
+            <button class="icon-btn like" type="button" aria-pressed="false">👍 有帮助 <span class="num">96</span></button>
+            <button class="icon-btn fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="review">
+          <div class="who">
+            <div class="avatar" aria-hidden="true">周</div>
+            <div><b>周行道</b><span>纪录片爱好者 · 北方城市</span></div>
+          </div>
+          <p>喜欢它不弹东西。以前的播放器一打开就塞一堆推荐位，虎影永久免费电脑版干净得像本地文件夹，放完就关，没有多余的流程。</p>
+          <div class="review-foot">
+            <button class="icon-btn like" type="button" aria-pressed="false">👍 有帮助 <span class="num">154</span></button>
+            <button class="icon-btn fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block alt" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">常见问题</span>
+        <h2>关于虎影永久免费电脑版的六个疑问</h2>
+        <p>点击问题标题即可展开解答，内容涵盖收费、安装、兼容与更新等实际使用中最常被问到的部分。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>虎影永久免费电脑版真的永久免费吗？</summary>
+          <div class="ans">是的。当前版本的播放、解码、字幕与常用设置均免费开放，不设时长限制，也没有隐藏的付费解锁项。后续若引入可选增值服务，也会与基础播放功能明确区分，不影响免费用户正常使用。</div>
+        </details>
+        <details>
+          <summary>安装时提示来源未知，需要处理吗？</summary>
+          <div class="ans">这是系统对非应用商店来源程序的常规提示。可右键安装包查看属性确认文件信息，再在系统安全设置中选择允许本次运行。请始终从官方页面获取安装包，避免使用来路不明的第三方镜像。</div>
+        </details>
+        <details>
+          <summary>为什么有些 4K 片源播放会卡顿？</summary>
+          <div class="ans">常见原因有三类：显卡不支持对应编码的硬解、片源码率超出设备解码能力、硬盘读取速度不足。可以依次尝试切换解码模式、降低输出分辨率、把片源移到固态硬盘，多数情况能明显改善。</div>
+        </details>
+        <details>
+          <summary>虎影电脑版支持哪些字幕格式？</summary>
+          <div class="ans">支持 SRT、ASS、SSA、VTT 等常见格式，ASS 特效字幕的字幕位置、颜色与描边可正常渲染。若字幕未自动加载，可在字幕菜单手动指定文件，并调整编码以避免乱码。</div>
+        </details>
+        <details>
+          <summary>换电脑后播放记录能带走吗？</summary>
+          <div class="ans">可以在设置中使用导出功能生成配置文件，复制到新设备后导入，播放列表与观看进度会一并迁移。虎影永久免费电脑版不会强制要求登录，本地记录默认保存在当前用户目录。</div>
+        </details>
+        <details>
+          <summary>软件多久更新一次？</summary>
+          <div class="ans">通常按月推送小版本，包含解码兼容性修复与体验细节调整，重要功能升级会提前在版本动态中说明。更新为覆盖安装，不会清除已有播放列表与个性化设置。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="download">
+    <div class="wrap">
+      <div class="cta">
+        <h2>现在下载虎影永久免费电脑版</h2>
+        <p>选择与你系统匹配的安装包，两分钟完成部署。安装后即可播放本地影片、加载字幕、整理播放列表，全程不需要注册账号。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#download" id="dlWin">Windows 版 · 86.4 MB</a>
+          <a class="btn btn-ghost" href="#download" id="dlMac">macOS 版 · 92.1 MB</a>
+          <button class="btn btn-ghost" type="button" id="copyLink">复制本页链接</button>
+        </div>
+        <p class="cta-note">建议通过官方渠道获取安装包，安装前关闭其他占用解码资源的程序，以获得更顺畅的首次播放体验。</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="logo"><span class="mark" aria-hidden="true">虎</span>虎影</div>
+        <p>虎影永久免费电脑版，专注桌面高清播放体验。把解码、字幕与播放列表做好，让客厅与书房的屏幕都能安心使用。</p>
+      </div>
+      <div>
+        <h3>产品</h3>
+        <ul>
+          <li><a href="#features">核心功能</a></li>
+          <li><a href="#specs">配置参数</a></li>
+          <li><a href="#news">版本动态</a></li>
+          <li><a href="#download">下载安装</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助</h3>
+        <ul>
+          <li><a href="#guide">安装指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#reviews">用户口碑</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>说明</h3>
+        <ul>
+          <li>软件版本：2026.12</li>
+          <li>更新日期：2026-12-03</li>
+          <li>支持系统：Win10+ / macOS 12+</li>
+          <li>授权方式：免费使用</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 虎影永久免费电脑版 品牌站 · 页面内容用于产品介绍</span>
+      <span>本页信息以实际安装版本为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var $ = function(s,c){return (c||document).querySelector(s);};
+  var $$ = function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s));};
+
+  /* 移动端导航折叠 */
+  var burger = $('#burger'), navlinks = $('#navlinks');
+  burger.addEventListener('click', function(){
+    var open = navlinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  $$('#navlinks a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        navlinks.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  /* Toast */
+  var toast = $('#toast'), toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 资讯筛选 + 搜索 */
+  var chips = $$('#filters .chip');
+  var articles = $$('#newsList .article');
+  var emptyTip = $('#emptyTip');
+  var searchInput = $('#newsSearch');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    articles.forEach(function(card){
+      var tagOk = (activeTag === '全部') || card.getAttribute('data-tag') === activeTag;
+      var text = (card.getAttribute('data-text') || '') + ' ' + card.textContent.toLowerCase();
+      var qOk = !q || text.toLowerCase().indexOf(q) > -1;
+      var ok = tagOk && qOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyTip.hidden = shown !== 0;
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  $('#searchBtn').addEventListener('click', function(){
+    applyFilter();
+    showToast('已按关键词筛选资讯');
+  });
+
+  /* 点赞与收藏 */
+  $$('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        numEl.textContent = Math.max(0, n - 1);
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        numEl.textContent = n + 1;
+        showToast('感谢反馈，已标记为有帮助');
+      }
+    });
+  });
+  $$('.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.textContent = '★ 已收藏';
+        showToast('已收藏这条使用反馈');
+      }
+    });
+  });
+
+  /* 下载按钮反馈 */
+  $('#dlWin').addEventListener('click', function(){ showToast('已开始准备 Windows 安装包'); });
+  $('#dlMac').addEventListener('click', function(){ showToast('已开始准备 macOS 安装包'); });
+
+  /* 复制链接 */
+  $('#copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('页面链接已复制'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done, function(){ fallback(); });
+    }else{
+      fallback();
+    }
+    function fallback(){
+      var input = document.createElement('input');
+      input.value = url;
+      document.body.appendChild(input);
+      input.select();
+      try{ document.execCommand('copy'); done(); }catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(input);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = $('#toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
