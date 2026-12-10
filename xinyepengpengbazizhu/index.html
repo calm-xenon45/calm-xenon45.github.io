@@ -1,0 +1,958 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>新野碰碰捌自助台球俱乐部开业_新野台球馆_自助台球俱乐部</title>
+<meta name="description" content="新野碰碰捌自助台球俱乐部开业啦！新野本地24小时自助台球馆，扫码开台、无打扰畅打，中式八球与斯诺克球台齐备，开业期间会员充值优惠，欢迎到店体验。">
+<meta name="keywords" content="新野碰碰捌自助台球俱乐部开业,新野台球馆,自助台球俱乐部">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+  :root{
+    --green:#0f6b4f;
+    --green-dark:#0a4a37;
+    --green-soft:#e6f2ed;
+    --gold:#c9932f;
+    --gold-soft:#fbf2df;
+    --ink:#17231f;
+    --ink-2:#3c4a45;
+    --muted:#68766f;
+    --bg:#f5f8f6;
+    --card:#ffffff;
+    --line:#dbe6e1;
+    --radius:16px;
+    --shadow:0 10px 30px rgba(15,107,79,.10);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+    background:var(--bg);
+    color:var(--ink);
+    line-height:1.75;
+    font-size:16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:inherit;text-decoration:none}
+  ul{list-style:none}
+  .wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 20px}
+  .section{padding:72px 0}
+  .section-alt{background:#fff}
+  .eyebrow{
+    display:inline-block;font-size:.78rem;letter-spacing:.18em;
+    color:var(--green);background:var(--green-soft);
+    padding:6px 14px;border-radius:999px;font-weight:700;margin-bottom:14px;
+  }
+  h2{font-size:clamp(1.5rem,3.2vw,2.1rem);line-height:1.35;color:var(--green-dark);letter-spacing:.01em}
+  h3{font-size:1.12rem;color:var(--ink);margin-bottom:10px;line-height:1.5}
+  .lead{color:var(--ink-2);max-width:760px;margin-top:14px}
+  .sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:36px}
+  .sec-head p{color:var(--muted);font-size:.94rem;max-width:520px}
+
+  /* ===== 顶部导航 ===== */
+  .topbar{background:var(--green-dark);color:#d9ece4;font-size:.82rem}
+  .topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+  .topbar b{color:#ffe4ac;font-weight:600}
+  header.site{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:12px 0}
+  .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.16rem;color:var(--green-dark);letter-spacing:.02em}
+  .logo .mark{
+    width:38px;height:38px;border-radius:12px;flex:none;
+    background:radial-gradient(circle at 30% 30%,#2fa37b,var(--green-dark));
+    display:grid;place-items:center;color:#fff;font-size:.7rem;font-weight:800;line-height:1;
+    box-shadow:inset 0 0 0 2px rgba(255,255,255,.18);
+  }
+  .menu{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+  .menu a{padding:8px 13px;border-radius:10px;font-size:.93rem;color:var(--ink-2);transition:.22s}
+  .menu a:hover,.menu a:focus-visible{background:var(--green-soft);color:var(--green-dark);outline:none}
+  .menu a.active{color:var(--green-dark);font-weight:700;background:var(--green-soft)}
+  .nav-cta{
+    background:var(--green);color:#fff;padding:10px 20px;border-radius:999px;
+    font-size:.92rem;font-weight:700;transition:.22s;white-space:nowrap;border:none;cursor:pointer;
+  }
+  .nav-cta:hover{background:var(--green-dark);box-shadow:var(--shadow)}
+  .burger{
+    display:none;width:44px;height:44px;border:1px solid var(--line);border-radius:12px;
+    background:#fff;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px;
+  }
+  .burger span{display:block;width:20px;height:2px;background:var(--green-dark);border-radius:2px;transition:.25s}
+  .burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+  .burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+  .burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+  /* ===== 首屏 ===== */
+  .hero{
+    position:relative;color:#fff;overflow:hidden;
+    background:linear-gradient(115deg,rgba(10,56,42,.93),rgba(15,107,79,.72) 55%,rgba(10,56,42,.55)),
+               url("https://images.unsplash.com/photo-1601645191163-3fc0d5d64e35?auto=format&fit=crop&w=1800&q=70") center/cover no-repeat;
+  }
+  .hero .wrap{padding:88px 20px 96px;display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+  .hero .badge{
+    display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.14);
+    border:1px solid rgba(255,228,172,.45);color:#ffe4ac;font-size:.8rem;font-weight:700;
+    padding:6px 15px;border-radius:999px;letter-spacing:.08em;
+  }
+  .hero h1{
+    font-size:clamp(1.8rem,4.6vw,3rem);line-height:1.28;margin:20px 0 18px;
+    letter-spacing:.01em;text-shadow:0 2px 20px rgba(0,0,0,.25);
+  }
+  .hero h1 em{color:#ffe4ac;font-style:normal}
+  .hero p.sub{color:#dcece6;max-width:560px;font-size:1.02rem}
+  .hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+  .btn{
+    display:inline-flex;align-items:center;gap:8px;padding:13px 26px;border-radius:999px;
+    font-weight:700;font-size:.95rem;cursor:pointer;border:1px solid transparent;transition:.22s;
+  }
+  .btn-main{background:var(--gold);color:#2a1d05}
+  .btn-main:hover{background:#e0a83a;box-shadow:0 10px 26px rgba(201,147,47,.35);transform:translateY(-2px)}
+  .btn-ghost{border-color:rgba(255,255,255,.5);color:#fff;background:rgba(255,255,255,.06)}
+  .btn-ghost:hover{background:rgba(255,255,255,.16)}
+  .hero-card{
+    background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);
+    border-radius:var(--radius);padding:26px;backdrop-filter:blur(8px);
+  }
+  .hero-card h3{color:#fff;font-size:1rem;letter-spacing:.06em;margin-bottom:16px}
+  .hero-card dl{display:grid;grid-template-columns:auto 1fr;gap:10px 14px;font-size:.9rem;color:#e2f1eb}
+  .hero-card dt{color:#ffe4ac;font-weight:700;white-space:nowrap}
+  .hero-card .note{
+    margin-top:18px;padding-top:16px;border-top:1px dashed rgba(255,255,255,.3);
+    font-size:.85rem;color:#cfe6dd;
+  }
+  .hero-stats{
+    display:flex;gap:34px;flex-wrap:wrap;margin-top:44px;padding-top:26px;
+    border-top:1px solid rgba(255,255,255,.22);
+  }
+  .hero-stats div strong{display:block;font-size:1.6rem;color:#ffe4ac;line-height:1.2}
+  .hero-stats div span{font-size:.83rem;color:#cfe6dd}
+
+  /* ===== 开业快讯 ===== */
+  .news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .news-card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:24px;transition:.25s;position:relative;overflow:hidden;
+  }
+  .news-card::before{content:"";position:absolute;left:0;top:0;width:4px;height:100%;background:var(--green-soft);transition:.25s}
+  .news-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bfdccf}
+  .news-card:hover::before{background:var(--gold)}
+  .news-card time{font-size:.78rem;color:var(--muted);letter-spacing:.05em}
+  .news-card h3{margin:8px 0 10px;font-size:1.04rem}
+  .news-card p{font-size:.9rem;color:var(--ink-2)}
+
+  /* ===== 亮点 ===== */
+  .feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  .feature{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px 24px;
+    transition:.25s;
+  }
+  .feature:hover{border-color:#a8d3c2;box-shadow:var(--shadow);transform:translateY(-3px)}
+  .feature .ico{
+    width:48px;height:48px;border-radius:14px;background:var(--green-soft);color:var(--green-dark);
+    display:grid;place-items:center;font-size:1.28rem;font-weight:800;margin-bottom:16px;
+  }
+  .feature p{font-size:.92rem;color:var(--ink-2)}
+
+  /* ===== 球台与价目 ===== */
+  .price-wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:start}
+  .price-lines{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+  .price-lines .row{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px 22px;border-bottom:1px solid var(--line);font-size:.94rem}
+  .price-lines .row:last-child{border-bottom:none}
+  .price-lines .row strong{color:var(--green-dark)}
+  .price-lines .row small{display:block;color:var(--muted);font-size:.78rem;font-weight:400}
+  .price-lines .num{color:var(--gold);font-weight:800;white-space:nowrap}
+  .table-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+  .tab-btn{
+    border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 18px;
+    font-size:.88rem;cursor:pointer;color:var(--ink-2);transition:.2s;
+  }
+  .tab-btn:hover{border-color:#a8d3c2;color:var(--green-dark)}
+  .tab-btn.active{background:var(--green);border-color:var(--green);color:#fff;font-weight:700}
+  .tab-panel{display:none;animation:fade .35s ease}
+  .tab-panel.active{display:block}
+  @keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+  .tab-panel img{border-radius:var(--radius);margin-bottom:16px;aspect-ratio:16/9;object-fit:cover;width:100%}
+  .tab-panel p{font-size:.92rem;color:var(--ink-2)}
+
+  /* ===== 环境画廊 ===== */
+  .gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+  .gallery figure{position:relative;border-radius:14px;overflow:hidden;background:#dfeae5}
+  .gallery figure img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3;transition:.4s}
+  .gallery figure:hover img{transform:scale(1.05)}
+  .gallery figcaption{
+    position:absolute;left:0;right:0;bottom:0;padding:26px 14px 12px;font-size:.8rem;color:#fff;
+    background:linear-gradient(transparent,rgba(10,50,38,.82));
+  }
+  .gallery figure:first-child{grid-column:span 2;grid-row:span 2}
+
+  /* ===== 开业礼 ===== */
+  .promo{
+    background:linear-gradient(120deg,var(--green-dark),#12674c 60%,#0d5a43);
+    color:#fff;border-radius:22px;padding:52px 44px;position:relative;overflow:hidden;
+  }
+  .promo::after{
+    content:"";position:absolute;right:-80px;top:-80px;width:300px;height:300px;border-radius:50%;
+    background:radial-gradient(circle,rgba(201,147,47,.38),transparent 70%);
+  }
+  .promo h2{color:#fff}
+  .promo .lead{color:#d3e8e0}
+  .promo-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:34px;position:relative;z-index:1}
+  .promo-item{
+    background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+    border-radius:14px;padding:20px;transition:.25s;
+  }
+  .promo-item:hover{background:rgba(255,255,255,.17);transform:translateY(-3px)}
+  .promo-item strong{display:block;color:#ffe4ac;font-size:1.06rem;margin-bottom:6px}
+  .promo-item span{font-size:.86rem;color:#d3e8e0}
+  .promo-note{margin-top:26px;font-size:.82rem;color:#bcd8cf;position:relative;z-index:1}
+
+  /* ===== 预约与搜索 ===== */
+  .filter-bar{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:26px}
+  .search-box{flex:1;min-width:220px;position:relative}
+  .search-box input{
+    width:100%;padding:12px 16px 12px 42px;border:1px solid var(--line);border-radius:999px;
+    font-size:.93rem;background:#fff;color:var(--ink);outline:none;transition:.2s;
+    font-family:inherit;
+  }
+  .search-box input:focus{border-color:var(--green);box-shadow:0 0 0 4px rgba(15,107,79,.12)}
+  .search-box .icon{position:absolute;left:16px;top:50%;transform:translateY(-50%);color:var(--muted);font-size:.95rem}
+  .chips{display:flex;gap:8px;flex-wrap:wrap}
+  .chip{
+    border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 15px;
+    font-size:.83rem;cursor:pointer;color:var(--ink-2);transition:.2s;font-family:inherit;
+  }
+  .chip:hover{border-color:#a8d3c2}
+  .chip.on{background:var(--gold-soft);border-color:var(--gold);color:#7a5712;font-weight:700}
+  .slot-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .slot{
+    background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px;transition:.22s;
+  }
+  .slot:hover{border-color:#a8d3c2;box-shadow:0 6px 20px rgba(15,107,79,.08)}
+  .slot h3{font-size:1rem;margin-bottom:4px}
+  .slot .meta{font-size:.82rem;color:var(--muted);margin-bottom:12px}
+  .slot .tags{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px}
+  .slot .tags span{font-size:.74rem;background:var(--green-soft);color:var(--green-dark);padding:3px 9px;border-radius:6px}
+  .slot .act{display:flex;align-items:center;justify-content:space-between;gap:10px}
+  .like-btn{
+    border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 14px;
+    font-size:.8rem;cursor:pointer;color:var(--ink-2);transition:.2s;font-family:inherit;
+  }
+  .like-btn:hover{border-color:#e2b8b8;color:#b3402f}
+  .like-btn.liked{background:#fdeceb;border-color:#e8b3ad;color:#b3402f;font-weight:700}
+  .empty-tip{display:none;text-align:center;color:var(--muted);padding:40px 0;font-size:.92rem}
+  .empty-tip.show{display:block}
+
+  /* ===== FAQ ===== */
+  .faq{max-width:860px;margin:0 auto}
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:12px;overflow:hidden}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:none;padding:18px 22px;cursor:pointer;
+    font-size:.98rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;
+    align-items:center;gap:16px;font-family:inherit;transition:.2s;
+  }
+  .faq-q:hover{color:var(--green-dark);background:#fafcfb}
+  .faq-q .arrow{transition:.3s;color:var(--green);font-size:1.1rem;flex:none}
+  .faq-item.open .faq-q .arrow{transform:rotate(45deg)}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 22px}
+  .faq-a p{font-size:.9rem;color:var(--ink-2);padding-bottom:18px}
+
+  /* ===== 页脚 ===== */
+  footer.site{background:#0a2b21;color:#bfd8cf;padding:56px 0 26px;font-size:.9rem}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:36px;margin-bottom:40px}
+  footer.site h3{color:#fff;font-size:.98rem;margin-bottom:14px;letter-spacing:.05em}
+  footer.site a{color:#bfd8cf;transition:.2s}
+  footer.site a:hover{color:#ffe4ac}
+  footer.site li{margin-bottom:9px}
+  .foot-brand .logo{color:#fff;margin-bottom:14px}
+  .foot-brand p{font-size:.86rem;color:#9dbfb3;line-height:1.8}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:22px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:.8rem;color:#87a89c}
+
+  /* ===== 回到顶部 & Toast ===== */
+  #toTop{
+    position:fixed;right:22px;bottom:24px;width:48px;height:48px;border-radius:50%;
+    background:var(--green);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+    box-shadow:0 8px 22px rgba(10,74,55,.35);opacity:0;pointer-events:none;transition:.3s;z-index:70;
+  }
+  #toTop.show{opacity:1;pointer-events:auto}
+  #toTop:hover{background:var(--green-dark);transform:translateY(-3px)}
+  #toast{
+    position:fixed;left:50%;bottom:36px;transform:translate(-50%,20px);z-index:99;
+    background:#12261f;color:#fff;padding:11px 22px;border-radius:999px;font-size:.86rem;
+    opacity:0;pointer-events:none;transition:.3s;box-shadow:0 10px 30px rgba(0,0,0,.28);
+    max-width:90vw;text-align:center;
+  }
+  #toast.show{opacity:1;transform:translate(-50%,0)}
+
+  /* ===== 响应式 ===== */
+  @media (max-width:1024px){
+    .hero .wrap{grid-template-columns:1fr;gap:34px;padding:64px 20px 72px}
+    .hero-card{max-width:520px}
+    .news-grid,.feature-grid{grid-template-columns:repeat(2,1fr)}
+    .price-wrap{grid-template-columns:1fr;gap:28px}
+    .promo-grid{grid-template-columns:repeat(2,1fr)}
+    .slot-grid{grid-template-columns:repeat(2,1fr)}
+    .foot-grid{grid-template-columns:1fr 1fr}
+    .gallery{grid-template-columns:repeat(3,1fr)}
+    .gallery figure:first-child{grid-column:span 2;grid-row:span 1}
+  }
+  @media (max-width:768px){
+    body{font-size:15px}
+    .section{padding:52px 0}
+    .topbar .wrap{font-size:.76rem;justify-content:center;text-align:center}
+    .burger{display:flex}
+    .menu{
+      position:absolute;left:0;right:0;top:100%;background:#fff;flex-direction:column;
+      align-items:stretch;padding:10px 20px 18px;gap:2px;border-bottom:1px solid var(--line);
+      box-shadow:0 16px 28px rgba(10,50,38,.10);display:none;
+    }
+    .menu.open{display:flex}
+    .menu a{padding:12px 10px;border-radius:8px}
+    .nav-cta{display:none}
+    .hero-stats{gap:22px}
+    .hero-stats div strong{font-size:1.3rem}
+    .news-grid,.feature-grid,.promo-grid,.slot-grid{grid-template-columns:1fr}
+    .gallery{grid-template-columns:repeat(2,1fr)}
+    .gallery figure:first-child{grid-column:span 2}
+    .promo{padding:36px 22px;border-radius:18px}
+    .foot-grid{grid-template-columns:1fr;gap:26px}
+    .sec-head{align-items:flex-start}
+    .price-lines .row{flex-direction:column;align-items:flex-start;gap:4px}
+    .price-lines .row .num{align-self:flex-end}
+  }
+  @media (max-width:420px){
+    .gallery{grid-template-columns:1fr}
+    .gallery figure:first-child{grid-column:span 1}
+    #toTop{right:14px;bottom:16px;width:44px;height:44px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>营业时间：周一至周日 <b>10:00 — 次日 02:00</b>｜河南南阳新野县城</span>
+    <span>开业特惠进行中 · <b>会员充值享好礼</b></span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap">
+    <nav class="nav" aria-label="主导航">
+      <a class="logo" href="#top">
+        <span class="mark" aria-hidden="true">碰8</span>
+        碰碰捌自助台球
+      </a>
+      <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="menu" id="menu">
+        <a href="#news">开业快讯</a>
+        <a href="#feature">为何选我们</a>
+        <a href="#tables">球台与价目</a>
+        <a href="#env">场馆环境</a>
+        <a href="#promo">开业礼遇</a>
+        <a href="#booking">台位速览</a>
+        <a href="#faq">常见问答</a>
+      </div>
+      <button class="nav-cta" id="copyBtn">复制门店地址</button>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <span class="badge">新野首家自助式台球体验空间</span>
+        <h1>新野碰碰捌自助台球俱乐部开业，<em>扫码即开台</em>的自在球局</h1>
+        <p class="sub">经过持续筹备，新野碰碰捌自助台球俱乐部正式开业。门店位于新野县城生活圈内，配备中式八球、美式落袋与斯诺克球台，全程自助开台、自助扫码结算，不上钟、不打扰，给新野球友一个能安静练球、也能热闹组局的地方。</p>
+        <div class="hero-actions">
+          <a class="btn btn-main" href="#booking">查看可约台位</a>
+          <a class="btn btn-ghost" href="#promo">领取开业礼遇</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>16</strong><span>张专业球台</span></div>
+          <div><strong>600㎡</strong><span>宽敞击球空间</span></div>
+          <div><strong>16h</strong><span>超长营业时间</span></div>
+          <div><strong>24h</strong><span>线上预约开放</span></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="门店信息速览">
+        <h3>门店信息速览</h3>
+        <dl>
+          <dt>门店</dt><dd>碰碰捌自助台球俱乐部（新野店）</dd>
+          <dt>地址</dt><dd>河南省南阳市新野县城区中心生活广场三层</dd>
+          <dt>营业</dt><dd>10:00 — 次日 02:00</dd>
+          <dt>球台</dt><dd>中式八球 10 张 · 美式落袋 4 张 · 斯诺克 2 张</dd>
+          <dt>计费</dt><dd>按台按时自助计费，扫码开台即计时</dd>
+        </dl>
+        <p class="note">开业期间到店，可向现场工作人员咨询会员充值方案与体验时段安排。</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 开业快讯 -->
+  <section class="section" id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">OPENING NEWS</span>
+          <h2>新野碰碰捌自助台球俱乐部开业快讯</h2>
+          <p>从筹备到开台，记录这家新野台球场馆的每一个节点，也让球友第一时间了解开业期间的安排。</p>
+        </div>
+      </div>
+      <div class="news-grid">
+        <article class="news-card">
+          <time datetime="2026-12-03">2026 年 12 月 3 日</time>
+          <h3>门店正式开业，16 张球台全量开放</h3>
+          <p>新野碰碰捌自助台球俱乐部完成全部球台调试与灯光校准，中式八球、美式落袋、斯诺克三类球台同步对外开放，球友可到店直接扫码开台，也可提前线上查看台位状态。</p>
+        </article>
+        <article class="news-card">
+          <time datetime="2026-12-01">2026 年 12 月 1 日</time>
+          <h3>自助系统上线，开台结算全程自助</h3>
+          <p>门店引入自助开台系统，扫码选台、计时、结算一气呵成。没有反复催单，也不需要等待服务员，练球节奏完全由自己掌握，这也是自助台球俱乐部最受新野年轻球友欢迎的部分。</p>
+        </article>
+        <article class="news-card">
+          <time datetime="2026-11-26">2026 年 11 月 26 日</time>
+          <h3>试营业期间迎来首批球友组局</h3>
+          <p>试营业阶段，多批新野本地球友到店体验，围绕中式八球规则、球杆选择与基础走位进行了交流。门店据此调整了球台间距与休息区布置，让整片击球区更从容。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 亮点 -->
+  <section class="section section-alt" id="feature">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">WHY US</span>
+          <h2>为何新野球友愿意来碰碰捌打球</h2>
+          <p>自助不是简化服务，而是把时间还给球友。我们把注意力放在球台状态、空间感受与开台效率上。</p>
+        </div>
+      </div>
+      <div class="feature-grid">
+        <article class="feature">
+          <div class="ico" aria-hidden="true">台</div>
+          <h3>球台定期校平与换布</h3>
+          <p>中式八球台面按周期进行校平、清洁与台呢维护，库边弹性保持稳定，落袋口尺寸统一。对经常练球的球友来说，稳定的台面反馈比花哨装修更重要。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">自</div>
+          <h3>全程自助，不被打断</h3>
+          <p>扫码开台后即开始计时，续时、暂停、结算均在手机端完成。没有中途推销，也没有频繁询问，适合一个人练手感，也适合朋友之间安静打完一整局。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">光</div>
+          <h3>无影灯与低眩光布光</h3>
+          <p>每张球台配备独立灯罩，光源集中在台面范围内，减少反光与阴影。长时间对局时眼睛负担更小，电视转播式的光感也让打球画面更好看。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">隔</div>
+          <h3>台距宽松，互不干扰</h3>
+          <p>球台之间预留充足挥杆与观战空间，相邻台位不会互相影响。休息区与击球区分区布置，朋友观战、短暂休息都有合适位置。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">器</div>
+          <h3>球杆与配件可选</h3>
+          <p>门店备有不同配重与杆头硬度的公用球杆，并提供巧粉、架杆、三角架等基础配件。初次接触台球的球友，也能在工作人员指引下快速上手。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">夜</div>
+          <h3>营业至凌晨两点</h3>
+          <p>工作日下班后、周末深夜想打球，都能找到台位。新野城区夜生活选择不多，一间灯亮着的自助台球俱乐部，恰好补上了这段时间。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 球台与价目 -->
+  <section class="section" id="tables">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">TABLES &amp; PRICE</span>
+          <h2>球台类型与自助计费说明</h2>
+          <p>不同球台适合不同玩法，选择前可以先看看台面规格与建议人群，再到店扫码开台。</p>
+        </div>
+      </div>
+      <div class="price-wrap">
+        <div>
+          <div class="table-tabs" role="tablist" aria-label="球台类型切换">
+            <button class="tab-btn active" role="tab" aria-selected="true" data-tab="t1">中式八球</button>
+            <button class="tab-btn" role="tab" aria-selected="false" data-tab="t2">美式落袋</button>
+            <button class="tab-btn" role="tab" aria-selected="false" data-tab="t3">斯诺克</button>
+          </div>
+          <div class="tab-panel active" id="t1">
+            <img src="https://images.unsplash.com/photo-1611891487122-207579d67d98?auto=format&fit=crop&w=900&q=70" alt="新野碰碰捌自助台球俱乐部中式八球球台台面近景" loading="lazy">
+            <p>中式八球是门店的主力台型，共 10 张台。台面速度适中，库边回弹稳定，适合新野本地球友日常对局与练习走位。开台后系统自动计时，中途离台可按操作说明暂停，回来继续打。</p>
+          </div>
+          <div class="tab-panel" id="t2">
+            <img src="https://images.unsplash.com/photo-1579306194872-64d3b7bac4c2?auto=format&fit=crop&w=900&q=70" alt="新野碰碰捌自助台球俱乐部美式落袋球台与球杆" loading="lazy">
+            <p>美式落袋台共 4 张，袋口相对宽松，节奏明快，适合朋友之间快节奏对局。门店同时准备轻量球杆，新手可以更轻松地完成击球动作，减少初学时的挫败感。</p>
+          </div>
+          <div class="tab-panel" id="t3">
+            <img src="https://images.unsplash.com/photo-1585129935127-3d9e5e8b8c1a?auto=format&fit=crop&w=900&q=70" alt="新野碰碰捌自助台球俱乐部斯诺克球台绿色台呢" loading="lazy">
+            <p>斯诺克台 2 张，台面更大、袋口更紧，更适合有基础的球友练习准度与控球。门店建议初次尝试斯诺克的球友先从中式八球熟悉击球节奏，再挑战大台。</p>
+          </div>
+        </div>
+        <div>
+          <div class="price-lines">
+            <div class="row">
+              <div><strong>中式八球台</strong><small>常规时段 · 按小时计费</small></div>
+              <span class="num">以门店现场公示为准</span>
+            </div>
+            <div class="row">
+              <div><strong>美式落袋台</strong><small>适合快节奏对局与新手</small></div>
+              <span class="num">以门店现场公示为准</span>
+            </div>
+            <div class="row">
+              <div><strong>斯诺克台</strong><small>大台练习 · 建议提前预约</small></div>
+              <span class="num">以门店现场公示为准</span>
+            </div>
+            <div class="row">
+              <div><strong>会员储值</strong><small>开业期间充值有额外赠送</small></div>
+              <span class="num">到店咨询</span>
+            </div>
+            <div class="row">
+              <div><strong>包段时段</strong><small>工作日下午 · 适合长时间练球</small></div>
+              <span class="num">详情请咨询</span>
+            </div>
+          </div>
+          <p class="lead" style="font-size:.88rem;color:var(--muted)">计费以门店自助系统显示为准，开台前请确认台号与计价方式。若遇系统异常，可联系现场工作人员协助处理。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 环境 -->
+  <section class="section section-alt" id="env">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">SPACE</span>
+          <h2>场馆环境：安静、亮堂、好停脚</h2>
+          <p>我们把 600 平方米分成击球区、休息区与自助服务区，让一次到店既能认真打球，也能坐下来聊两句。</p>
+        </div>
+      </div>
+      <div class="gallery">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1611891487122-207579d67d98?auto=format&fit=crop&w=1000&q=70" alt="新野碰碰捌自助台球俱乐部整体击球区环境" loading="lazy">
+          <figcaption>击球区：球台排布宽松，走位与观战都不拥挤</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1595433562696-a9a3f0a0b1e2?auto=format&fit=crop&w=700&q=70" alt="碰碰捌自助台球俱乐部门店入口与自助开台提示牌" loading="lazy">
+          <figcaption>入口与自助开台区</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1579306194872-64d3b7bac4c2?auto=format&fit=crop&w=700&q=70" alt="碰碰捌自助台球俱乐部球台灯光与台呢细节" loading="lazy">
+          <figcaption>灯光集中，台面清晰</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=700&q=70" alt="碰碰捌自助台球俱乐部休息区球友交流" loading="lazy">
+          <figcaption>休息区可短暂停留</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1585129935127-3d9e5e8b8c1a?auto=format&fit=crop&w=700&q=70" alt="碰碰捌自助台球俱乐部斯诺克大台与球具" loading="lazy">
+          <figcaption>斯诺克大台区</figcaption>
+        </figure>
+      </div>
+      <p class="lead" style="font-size:.9rem;color:var(--muted)">门店位于新野县城区中心生活广场三层，楼下有停车与餐饮配套，打完球可以就近吃饭休息，适合朋友组局、同事小聚与周末练球。</p>
+    </div>
+  </section>
+
+  <!-- 开业礼 -->
+  <section class="section" id="promo">
+    <div class="wrap">
+      <div class="promo">
+        <span class="eyebrow" style="background:rgba(255,228,172,.18);color:#ffe4ac">OPENING GIFT</span>
+        <h2>新野碰碰捌自助台球俱乐部开业礼遇</h2>
+        <p class="lead">开业期间，门店围绕新球友体验与老球友练球两个方向准备了几项安排，具体规则以门店现场说明为准。</p>
+        <div class="promo-grid">
+          <div class="promo-item">
+            <strong>首次到店体验</strong>
+            <span>新球友到店可咨询开业体验时段，按现场安排开台。</span>
+          </div>
+          <div class="promo-item">
+            <strong>会员充值赠送</strong>
+            <span>储值方案含额外赠送额度，适合常来练球的球友。</span>
+          </div>
+          <div class="promo-item">
+            <strong>组局包段优惠</strong>
+            <span>多人同行可咨询连续时段安排，人均更从容。</span>
+          </div>
+          <div class="promo-item">
+            <strong>新手入门指引</strong>
+            <span>现场提供基础规则与握杆姿势讲解，上手更快。</span>
+          </div>
+        </div>
+        <p class="promo-note">温馨提示：开业活动时段与名额以门店公告为准，建议到店前电话或在门店服务号确认。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 台位速览 + 筛选 + 点赞 -->
+  <section class="section section-alt" id="booking">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">TABLE FINDER</span>
+          <h2>台位速览：按台型与时段快速查找</h2>
+          <p>以下为门店台位与时段示意，可按台型筛选或输入关键词搜索，点击「想打」记录你的偏好。</p>
+        </div>
+      </div>
+
+      <div class="filter-bar">
+        <div class="search-box">
+          <span class="icon" aria-hidden="true">⌕</span>
+          <input type="search" id="searchInput" placeholder="搜索台型，例如「中式八球」「斯诺克」「新手」" aria-label="搜索台位">
+        </div>
+        <div class="chips" id="chips">
+          <button class="chip on" data-type="all">全部</button>
+          <button class="chip" data-type="中式八球">中式八球</button>
+          <button class="chip" data-type="美式落袋">美式落袋</button>
+          <button class="chip" data-type="斯诺克">斯诺克</button>
+        </div>
+      </div>
+
+      <div class="slot-grid" id="slotGrid">
+        <article class="slot" data-type="中式八球" data-key="中式八球 新手友好 工作日下午">
+          <h3>中式八球 · 1 号台</h3>
+          <p class="meta">近入口 · 台距宽松 · 工作日下午</p>
+          <div class="tags"><span>中式八球</span><span>新手友好</span><span>靠边安静</span></div>
+          <div class="act">
+            <span class="meta" style="margin:0">适合单人或双人对局</span>
+            <button class="like-btn" data-count="128">想打 <b>128</b></button>
+          </div>
+        </article>
+        <article class="slot" data-type="中式八球" data-key="中式八球 练球 走位 晚场">
+          <h3>中式八球 · 5 号台</h3>
+          <p class="meta">击球区中部 · 灯光明亮 · 晚场热门</p>
+          <div class="tags"><span>中式八球</span><span>练手感</span><span>晚场</span></div>
+          <div class="act">
+            <span class="meta" style="margin:0">适合练习走位与准度</span>
+            <button class="like-btn" data-count="96">想打 <b>96</b></button>
+          </div>
+        </article>
+        <article class="slot" data-type="美式落袋" data-key="美式落袋 快节奏 朋友组局">
+          <h3>美式落袋 · 11 号台</h3>
+          <p class="meta">靠休息区 · 节奏轻快 · 组局方便</p>
+          <div class="tags"><span>美式落袋</span><span>快节奏</span><span>组局</span></div>
+          <div class="act">
+            <span class="meta" style="margin:0">适合朋友之间快打</span>
+            <button class="like-btn" data-count="74">想打 <b>74</b></button>
+          </div>
+        </article>
+        <article class="slot" data-type="美式落袋" data-key="美式落袋 新手 体验 轻球杆">
+          <h3>美式落袋 · 13 号台</h3>
+          <p class="meta">近自助服务区 · 可借轻球杆</p>
+          <div class="tags"><span>美式落袋</span><span>新手</span><span>体验</span></div>
+          <div class="act">
+            <span class="meta" style="margin:0">初次到店可优先选择</span>
+            <button class="like-btn" data-count="61">想打 <b>61</b></button>
+          </div>
+        </article>
+        <article class="slot" data-type="斯诺克" data-key="斯诺克 大台 准度 控球">
+          <h3>斯诺克 · 15 号台</h3>
+          <p class="meta">独立大台区 · 建议提前预约</p>
+          <div class="tags"><span>斯诺克</span><span>大台</span><span>进阶练习</span></div>
+          <div class="act">
+            <span class="meta" style="margin:0">适合练习长台与控制</span>
+            <button class="like-btn" data-count="53">想打 <b>53</b></button>
+          </div>
+        </article>
+        <article class="slot" data-type="斯诺克" data-key="斯诺克 安静 周末 练球">
+          <h3>斯诺克 · 16 号台</h3>
+          <p class="meta">角落位置 · 安静 · 周末午后</p>
+          <div class="tags"><span>斯诺克</span><span>安静</span><span>午后</span></div>
+          <div class="act">
+            <span class="meta" style="margin:0">适合长时间专注打球</span>
+            <button class="like-btn" data-count="47">想打 <b>47</b></button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配的台位，换个关键词试试，例如「中式八球」「新手」「下午」。</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="sec-head" style="justify-content:center;text-align:center">
+        <div>
+          <span class="eyebrow">FAQ</span>
+          <h2>关于新野碰碰捌自助台球俱乐部开业，你可能想问</h2>
+          <p style="margin:12px auto 0">整理球友到店前最常问的几个问题，帮助第一次来的朋友少走弯路。</p>
+        </div>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">第一次来自助台球俱乐部，需要提前预约吗？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>不强制预约，到店后可直接扫码查看空闲球台并开台。周末晚间与节假日台位较紧张，建议先在门店服务号查看台位状态，或电话确认后再前往，避免等待。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">自助开台怎么操作？不会用怎么办？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>在球台旁的二维码处扫码，按提示选择球台并开始计时，结束时再次扫码结算即可。若操作遇到问题，现场有工作人员协助，也可以请他们帮忙确认台号与计时状态。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">完全没有台球基础，能来打吗？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>当然可以。门店备有轻一些的公用球杆，开台后工作人员会简单说明握杆与站位。建议先从美式落袋或中式八球入手，节奏相对轻松，也更容易打出第一杆好球。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以自带球杆和巧粉吗？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>可以自带球杆、巧粉与手套等个人装备。进店后请妥善放置球杆，避免倚靠台面影响台呢。若使用门店公用球杆，取用与归位请放回指定位置。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">门店周边好停车吗？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>门店位于新野县城区中心生活广场三层，广场配有机动车与非机动车停车区域，晚间时段车位相对紧张，建议错峰出行或选择公共交通前往。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="logo"><span class="mark" aria-hidden="true">碰8</span>碰碰捌自助台球</div>
+        <p>新野碰碰捌自助台球俱乐部，提供中式八球、美式落袋与斯诺克球台，全程自助开台，适合练球、组局与朋友小聚。愿每一次开台，都打得尽兴。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#news">开业快讯</a></li>
+          <li><a href="#feature">为何选我们</a></li>
+          <li><a href="#tables">球台与价目</a></li>
+          <li><a href="#env">场馆环境</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务内容</h3>
+        <ul>
+          <li>自助开台计时</li>
+          <li>中式八球／美式落袋</li>
+          <li>斯诺克大台练习</li>
+          <li>会员储值与组局包段</li>
+        </ul>
+      </div>
+      <div>
+        <h3>到店信息</h3>
+        <ul>
+          <li>地址：河南省南阳市新野县城区中心生活广场三层</li>
+          <li>营业：10:00 — 次日 02:00</li>
+          <li>新野台球馆 · 自助台球俱乐部</li>
+          <li><a href="#booking">查看台位速览</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 新野碰碰捌自助台球俱乐部 · 开业信息以门店公告为准</span>
+      <span>新野碰碰捌自助台球俱乐部开业｜新野台球馆｜自助台球俱乐部</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SportsActivityLocation",
+  "name": "新野碰碰捌自助台球俱乐部",
+  "alternateName": "碰碰捌自助台球俱乐部（新野店）",
+  "description": "新野碰碰捌自助台球俱乐部开业，提供中式八球、美式落袋与斯诺克球台，全程自助开台，营业至次日凌晨两点。",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "CN",
+    "addressRegion": "河南省",
+    "addressLocality": "南阳市新野县",
+    "streetAddress": "城区中心生活广场三层"
+  },
+  "openingHours": "Mo-Su 10:00-02:00",
+  "priceRange": "以门店现场公示为准",
+  "url": "https://example.com/xinye-pengpengba-billiards",
+  "sameAs": "https://example.com/xinye-pengpengba-billiards"
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 移动端导航 ---------- */
+  var burger = document.getElementById('burger');
+  var menu = document.getElementById('menu');
+  burger.addEventListener('click', function(){
+    var open = menu.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  menu.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if (menu.classList.contains('open')) {
+        menu.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+        burger.setAttribute('aria-label','展开导航菜单');
+      }
+    });
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var navLinks = Array.prototype.slice.call(menu.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  function highlight(){
+    var pos = window.scrollY + 140;
+    var current = sections[0];
+    sections.forEach(function(sec){
+      if (sec.offsetTop <= pos) current = sec;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', current && a.getAttribute('href') === '#' + current.id);
+    });
+  }
+  window.addEventListener('scroll', highlight, {passive:true});
+  highlight();
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 复制地址 ---------- */
+  var address = '河南省南阳市新野县城区中心生活广场三层 碰碰捌自助台球俱乐部';
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    function done(){
+      showToast('门店地址已复制，欢迎到店打球');
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(address).then(done).catch(fallback);
+    } else {
+      fallback();
+    }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = address;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); done(); }
+      catch(e){ showToast('地址：' + address); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* ---------- 球台标签切换 ---------- */
+  var tabBtns = document.querySelectorAll('.tab-btn');
+  tabBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tabBtns.forEach(function(b){
+        b.classList.remove('active');
+        b.setAttribute('aria-selected','false');
+      });
+      document.querySelectorAll('.tab-panel').forEach(function(p){ p.classList.remove('active'); });
+      btn.classList.add('active');
+      btn.setAttribute('aria-selected','true');
+      var panel = document.getElementById(btn.dataset.tab);
+      if (panel) panel.classList.add('active');
+    });
+  });
+
+  /* ---------- 搜索 + 标签筛选 ---------- */
+  var searchInput = document.getElementById('searchInput');
+  var chips = document.querySelectorAll('.chip');
+  var slots = Array.prototype.slice.call(document.querySelectorAll('.slot'));
+  var emptyTip = document.getElementById('emptyTip');
+  var activeType = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    slots.forEach(function(card){
+      var type = card.dataset.type;
+      var key = (card.dataset.key + ' ' + card.textContent).toLowerCase();
+      var typeOk = (activeType === 'all') || (type === activeType);
+      var keyOk = q === '' || key.indexOf(q) !== -1;
+      var show = typeOk && keyOk;
+      card.style.display = show ? '' : 'none';
+      if (show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('on'); });
+      chip.classList.add('on');
+      activeType = chip.dataset.type;
+      applyFilter();
+    });
+  });
+
+  /* ---------- 想打（点赞） ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var b = btn.querySelector('b');
+      var n = parseInt(btn.dataset.count, 10);
+      var liked = btn.classList.toggle('liked');
+      var next = liked ? n + 1 : n;
+      btn.dataset.count = String(next);
+      b.textContent = String(next);
+      showToast(liked ? '已记录「想打」，到店可优先咨询该台位' : '已取消「想打」');
+    });
+  });
+
+  /* ---------- FAQ 折叠 ---------- */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? a.scrollHeight + 'px' : '0px';
+      if (open) {
+        document.querySelectorAll('.faq-item.open').forEach(function(other){
+          if (other !== item) {
+            other.classList.remove('open');
+            other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+            other.querySelector('.faq-a').style.maxHeight = '0px';
+          }
+        });
+      }
+    });
+  });
+  window.addEventListener('resize', function(){
+    document.querySelectorAll('.faq-item.open .faq-a').forEach(function(a){
+      a.style.maxHeight = a.scrollHeight + 'px';
+    });
+  });
+
+})();
+</script>
+</body>
+  </html>
